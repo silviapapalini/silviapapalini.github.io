@@ -1,6 +1,6 @@
 ---
 title: Avoid food to control fear 
-summary: We investigate the mechanisms underpinning excessive avoidance behaviors in Anorexia Nervosa (AN).
+summary: In this project we investigated the mechanisms underpinning excessive avoidance behaviors in Anorexia Nervosa (AN). 
 
 date: "2018-10-23"
 
