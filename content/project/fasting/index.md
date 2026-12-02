@@ -1,6 +1,6 @@
 ---
 title: The power of hunger
-summary: Fasting bolster brainpower. We are investigating fasting's effects on instrumental avoidance learning and error-based learning (fear extinction). 
+summary: Fasting bolster brainpower. We investigated fasting's effects on instrumental avoidance learning and error-based learning (fear extinction). 
 
 date: "2018-05-23"
 
