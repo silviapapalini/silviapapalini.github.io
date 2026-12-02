@@ -1,6 +1,6 @@
 ---
 title: The neurocircuitry of relief in pathological avoidance
-summary: We are examining how the brain of individuals with an obsessive-compulsive disorder processes relief during avoidance learning.
+summary: We examined how the brain of individuals with an obsessive-compulsive disorder processes relief during avoidance learning.
 
 
 date: "2018-10-23"
