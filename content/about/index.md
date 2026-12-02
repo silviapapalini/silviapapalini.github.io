@@ -4,16 +4,12 @@ widget: page
 title: 'About me'
 ---
 
-## My academic path
-
 {{< figure src="silvia.jpg" class="floatright" >}}
 
-I hold a Master's degree in Experimental Psychology and obtained my first Ph.D. in Psychological Sciences at the University of Florence (UniFi), Italy, conducting basic research on reward-related brain processes in humans. I developed my scientific knowledge on reward-processing and neuroimaging skills also working in collaboration with the Maastricht University (The Netherlands) via an Erasmus+ European grant I won in 2014. In 2016, I became a member of the 'Food and Cognition group' at the Donders Institute (The Netherlands) where I investigated the effects of a probiotic diet on neuro-cognition and stress, with a focus on cognitive control mechanisms. In 2018, I started a second Ph.D. at KULeuven with a more (neuro)translational stamp with the aim of translating knowledge from fundamental research to the clinical field. Currently, I am a postdoc researcher at the Donders Institute (RadboudUMC) and I am studying the role of relief in food seeking and overeating from different but interconnected angles: subjective experience, brain, physiology, and microbiota aspects.
+Why does a bar of chocolate feel so good during a stressful day? Is it the sweetness, or the moment the tension lifts? That second feeling, relief, is what I study: one of the most powerful rewards we know, and one of the least understood.
+My path began in Italy, with a Master's in Experimental Psychology and a Ph.D. at the University of Florence on how the brain processes reward. An Erasmus+ grant then took me to Maastricht University, where I learned neuroimaging and discovered how much I love doing science across borders and cultures.
+In 2016 I joined Prof. Esther Aarts's Food and Cognition group at the Donders Institute, where we ran one of the first human fMRI trials on probiotics and stress. My love for learning has never followed the usual academic path, so in 2018 I did what few people do twice: I started a second Ph.D., at KU Leuven, showing that relief is a reward strong enough to drive excessive avoidance. Along the way I won two FWO travel grants and chaired the first Expert Meeting on Avoidance, Pain and Fear.
+Today, back at the Donders Institute (Radboudumc) with Dr. Nils Kohn, I lead my own research line: can the relief we feel when we eat keep us reaching for food? I follow relief through mind, brain and body, and next, into the gut. An NWO grant as principal investigator supports my new relief-seeking task and its theory. A Donders Cross-Centre grant with Dr. Eliana Vassena brings relief into computational models, and a Distinguished Women Scientists Fund award took me to Prof. Dominik Bach's lab to study its physiology. I also work in a consortium with Wageningen University and twelve industry partners, testing six (pro-, pre- and post-)biotics for stress.
+In 2025 I chaired the first symposium on relief at the Dutch NVP conference. I also share this work through invited talks across Europe and public events such as Brain Awareness Week. And as a mindful-eating teacher in training, I want to understand overeating and to help prevent it.
 
-## My research
-
-The final aim of my research is to help people who struggle with excessive anxiety and emotional (non)eating. I am fascinated by the bidirectional relationship between food and learning. Currently, I am investigating the effects of overnight fasting and the role of dopamine-mediated mechanisms (i.e., relief) on conditioning, error-based learning, and instrumental avoidance. I am conducting research in healthy individuals as well as in individuals with pathological control and excessive avoidance behaviors (i.e., Anorexia Nervosa and Obsessive-Compulsive Disorder). In my research, I like to apply an interdisciplinary approach, integrating behavioral research, nutritional science, and neuroimaging (3TfMRI). To transfer my scientific knowledge to the applied field I have participated in the Mindful Eating professional training (ME-CL1) and became a Mindful Eating teacher in training.
-
-## My future aspirations as a researcher
-
-Currently, I am an MSCA and ERCsg aspirant/applicant. If founded, my project will focus on the fundamental learning processes underpinning excessive emotional eating.
+Outside the lab, you'll find me rock climbing, hiking in the wild and, above all, soaking up the warmth of my family and wonderful friends. Life, after all, is a whisper.
